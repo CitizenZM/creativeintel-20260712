@@ -134,3 +134,8 @@
 - 完成: Checked PR #235 and #212 (affiliate-os-dashboard): both OPEN; no test added
 - 验证: gh pr view 235/212 -> state OPEN mergedAt null; HANDOFF.md updated
 - 下一步: Re-check after Barron merges both; then add failing consecutivePrepareFailures test in impact-propose (affiliate repo)
+
+### 2026-12-02 09:50 · claude-sonnet-5-5 (barron-brain worker)
+- 完成: Not started: task targets ~/Projects/affiliate-os-dashboard-20260907 (PR #235 branch + impact-propose test), which is outside this project dir
+- 验证: ls ../affiliate-os-dashboard-20260907 exists; no consecutivePrepareFailures/impact-propose in creativeintel; no changes made, branch fix/export-libtv-canvasurl-scheme untouched
+- 下一步: Re-dispatch the task with cwd = affiliate-os-dashboard-20260907, or explicitly allow work in that dir
