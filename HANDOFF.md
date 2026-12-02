@@ -125,3 +125,7 @@
 - 完成: Swarm round 8: merged creativeintel #208 (batch mtime skew; video critic no longer scores half-written files); overnight total tonight incl. affiliate scope: CI #194-#208, AS #5-#13, AFF #242-#244 #246 #248
 - 验证: #208: brain 175/175, state-r3 10x 0 fail, real batch statuses identical main vs branch
 - 下一步: Barron: reminders doc; queue: impact-propose consecutivePrepareFailures after #235/#212
+
+### 2026-12-02 · claude-sonnet-5-5 (barron-brain worker)
+- 状态: PR #235 (affiliate-os-dashboard, "SEND-FREEZE guard in every external writer and gmail-send") = OPEN, not merged; PR #212 (affiliate-os-dashboard, "Improve loop 2026-11-25") = OPEN, not merged. Neither exists in creativeintel (its latest is #208). impact-propose lives in the affiliate repo, not here.
+- 动作: 未加 consecutivePrepareFailures 失败测试 (前置条件 PR 未合并)；无代码改动。
