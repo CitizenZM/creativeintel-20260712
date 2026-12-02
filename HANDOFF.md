@@ -129,3 +129,8 @@
 ### 2026-12-02 · claude-sonnet-5-5 (barron-brain worker)
 - 状态: PR #235 (affiliate-os-dashboard, "SEND-FREEZE guard in every external writer and gmail-send") = OPEN, not merged; PR #212 (affiliate-os-dashboard, "Improve loop 2026-11-25") = OPEN, not merged. Neither exists in creativeintel (its latest is #208). impact-propose lives in the affiliate repo, not here.
 - 动作: 未加 consecutivePrepareFailures 失败测试 (前置条件 PR 未合并)；无代码改动。
+
+### 2026-12-02 08:48 · claude-sonnet-5-5 (barron-brain worker)
+- 完成: Checked PR #235 and #212 (affiliate-os-dashboard): both OPEN; no test added
+- 验证: gh pr view 235/212 -> state OPEN mergedAt null; HANDOFF.md updated
+- 下一步: Re-check after Barron merges both; then add failing consecutivePrepareFailures test in impact-propose (affiliate repo)
