@@ -139,3 +139,8 @@
 - 完成: Not started: task targets ~/Projects/affiliate-os-dashboard-20260907 (PR #235 branch + impact-propose test), which is outside this project dir
 - 验证: ls ../affiliate-os-dashboard-20260907 exists; no consecutivePrepareFailures/impact-propose in creativeintel; no changes made, branch fix/export-libtv-canvasurl-scheme untouched
 - 下一步: Re-dispatch the task with cwd = affiliate-os-dashboard-20260907, or explicitly allow work in that dir
+
+### 2026-12-03 07:22 · claude-sonnet-5-5 (barron-brain worker)
+- 完成: Not started: task targets affiliate-os-dashboard-20260907 repo, outside this project dir (hard limit: work only inside project dir)
+- 验证: No files changed, no branches created; cwd tree untouched
+- 下一步: Re-dispatch task with cwd=~/Projects/affiliate-os-dashboard-20260907
