@@ -3,6 +3,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { AppChrome } from "@/components/layout/app-chrome";
 import { UserMenu } from "@/components/layout/user-menu";
 import { isClerkActive } from "@/lib/auth/mode";
+import { accountUrl } from "@/lib/auth/account";
 import { currentAppUser } from "@/services/app-user";
 export const dynamic = "force-dynamic";
 // Clerk's components follow the app's light/dark tokens (globals.css).
@@ -44,8 +45,8 @@ export default async function AppLayout({children}: {children: React.ReactNode})
   return clerk ? (
           <ClerkProvider
             appearance={clerkAppearance}
-            signInUrl={process.env.NEXT_PUBLIC_CLERK_SIGN_IN_URL || "/sign-in"}
-            signUpUrl={process.env.NEXT_PUBLIC_CLERK_SIGN_UP_URL || "/sign-up"}
+            signInUrl={`${accountUrl()}/sign-in`}
+            signUpUrl={`${accountUrl()}/sign-up`}
           >
             {shell}
           </ClerkProvider>
