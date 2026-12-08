@@ -43,7 +43,7 @@ describe("P4: Ad Studio results back into Xark", () => {
     expect(q).toMatch(/if \(d\.review\) await saveReviewInsight\(r\.projectId, r, d\.review\)/);
     expect(q).toMatch(/scriptIdOf\(storyboardId\)/);
     expect(readFileSync("src/services/video-gen/adstudio-context.ts", "utf8")).toMatch(/prisma\.adPerformance\.findMany/);
-    expect(readFileSync("src/app/projects/[projectId]/deliver/page.tsx", "utf8")).toMatch(/prisma\.adStudioRun\.findMany[\s\S]*adStudioAdName\(/);
+    expect(readFileSync("src/app/(app)/projects/[projectId]/deliver/page.tsx", "utf8")).toMatch(/prisma\.adStudioRun\.findMany[\s\S]*adStudioAdName\(/);
     expect(readFileSync("src/app/api/projects/[projectId]/studio/adstudio-runs/route.ts", "utf8")).toMatch(/scripts: scriptSources/);
   });
   it("a weak review ranks above a strong one as an insight; the ad name carries the run id", () => {
@@ -52,7 +52,7 @@ describe("P4: Ad Studio results back into Xark", () => {
     expect(weak!.importance).toBeGreaterThan(strong!.importance);
     expect(weak!.importance).toBeCloseTo(0.67, 2);
     expect(adStudioAdName({ brand: "MIXIK", title: "Glow", hookType: "pain", engine: "auto", runId: "cmw7achmt0002vritoqg6xh4d" })).toMatch(/_ASPain_EAuto_Rg6xh4d$/);
-    expect(readFileSync("src/app/projects/[projectId]/deliver/page.tsx", "utf8")).toMatch(/engine: r\.engine, runId: r\.id \}/);
+    expect(readFileSync("src/app/(app)/projects/[projectId]/deliver/page.tsx", "utf8")).toMatch(/engine: r\.engine, runId: r\.id \}/);
   });
 });
 

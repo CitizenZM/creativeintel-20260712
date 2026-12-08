@@ -30,7 +30,7 @@ describe("page wiring", () => {
   const read = (p: string) => readFileSync(p, "utf8");
 
   it("opening the creative page does not generate images by itself", () => {
-    const page = read("src/app/projects/[projectId]/creative/page.tsx");
+    const page = read("src/app/(app)/projects/[projectId]/creative/page.tsx");
     expect(page).not.toMatch(/autoLoad=\{true\}/);
     expect(page).toMatch(/autoLoad=\{autoGenerateBoards\.has\(storyboard\.id\)\}/);
   });
@@ -40,7 +40,7 @@ describe("page wiring", () => {
   });
 
   it("the content page does not prefetch its filter, sort and asset links", () => {
-    const page = read("src/app/projects/[projectId]/content/page.tsx");
+    const page = read("src/app/(app)/projects/[projectId]/content/page.tsx");
     const links = page.match(/<Link\s+[^>]*?>/g) ?? [];
     expect(links.length).toBeGreaterThan(0);
     for (const link of links) expect(link).toContain("prefetch={false}");

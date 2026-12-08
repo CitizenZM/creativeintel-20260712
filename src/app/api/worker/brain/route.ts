@@ -1,3 +1,4 @@
+import { safePublicError } from "@/lib/public-error";
 /**
  * Video Brain worker endpoint (Mac daemon workers/video-brain). Auth: header `x-worker-token` (WORKER_TOKEN).
  *
@@ -114,6 +115,6 @@ export async function POST(request: Request) {
   } catch (err) {
     if (err instanceof AdStudioError) return NextResponse.json({ ok: false, error: err.message }, { status: err.status });
     console.error("[worker/brain]", err);
-    return NextResponse.json({ ok: false, error: err instanceof Error ? err.message : String(err) }, { status: 500 });
+    return NextResponse.json({ ok: false, error: safePublicError(err) }, { status: 500 });
   }
 }
